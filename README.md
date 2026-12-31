@@ -1,10 +1,10 @@
-# Useful Utilities
+# Gameplay Tweaks
  SCP:SL LabAPI plugin that contains various gameplay tweaks, mainly intended for servers with small playerbases.
 
 # Features
 Each feature is optional and can be toggled in the config.
 - Add SCP-096 and SCP-3114 to the regular spawn pool if they're not part of it already
-  - Players who have their SCP-096 preference in the red by any amount will not be forced to switch
+  - Respects your SCP-096 and SCP opt-out preferences
 - Disable specific types of respawn announcements
   - Announcement of Chaos waves is disabled by default
 - Disable the Alpha Warhead deadman's switch
