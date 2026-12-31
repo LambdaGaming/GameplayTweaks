@@ -1,12 +1,12 @@
 # Useful Utilities
- EXILED plugin for SCP:SL that contains various gameplay changes and configurations, mainly intended for servers with small playerbases.
+ SCP:SL LabAPI plugin that contains various gameplay tweaks, mainly intended for servers with small playerbases.
 
 # Features
 Each feature is optional and can be toggled in the config.
 - Add SCP-096 and SCP-3114 to the regular spawn pool if they're not part of it already
   - Players who have their SCP-096 preference in the red by any amount will not be forced to switch
-- Disable the announcement when a Chaos Insurgency wave spawns
-  - Currently partially broken due to a game bug; the intro and outro noises still play
+- Disable specific types of respawn announcements
+  - Announcement of Chaos waves is disabled by default
 - Disable the Alpha Warhead deadman's switch
 - Allow Scientists and Class Ds to downgrade themselves in SCP-914
   - Scientists will downgrade to Class D when knob is set to course

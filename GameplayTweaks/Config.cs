@@ -1,21 +1,14 @@
 using System.ComponentModel;
-using Exiled.API.Interfaces;
 
-namespace UsefulUtilities;
+namespace GameplayTweaks;
 
-public sealed class Config : IConfig
+public class Config
 {
-	[Description( "Indicates whether the plugin is enabled or not" )]
-	public bool IsEnabled { get; set; } = true;
-
-	[Description( "Whether or not debug messages should be shown in the console." )]
-	public bool Debug { get; set; } = false;
-
 	[Description( "Whether or not 096 and 3114 should be added to the regular spawn pool." )]
 	public bool ExtendedSpawnPool { get; set; } = true;
 
-	[Description( "Whether or not announcing Chaos Insurgency waves is disabled." )]
-	public bool DisableChaosAnnouncement { get; set; } = true;
+	[Description( "Which types of respawn announcements should be disabled. Leave blank for none and separate multiple values with a space. Available options: MTFWave, MTFMiniWave, ChaosWave, ChaosMiniWave" )]
+	public string DisabledRespawnAnnouncements { get; set; } = "ChaosWave ChaosMiniWave";
 
 	[Description( "Whether or not the Alpha Warhead deadman's switch is disabled." )]
 	public bool DisableDeadmansSwitch { get; set; } = true;
