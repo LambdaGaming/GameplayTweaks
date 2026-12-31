@@ -7,6 +7,7 @@ Each feature is optional and can be toggled in the config.
   - Respects your SCP-096 and SCP opt-out preferences
 - Disable specific types of respawn announcements
   - Announcement of Chaos waves is disabled by default
+  - This will not prevent Class Ds from hearing music when a Chaos wave spawns
 - Disable the Alpha Warhead deadman's switch
 - Allow Scientists and Class Ds to downgrade themselves in SCP-914
   - Scientists will downgrade to Class D when knob is set to course
